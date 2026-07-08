@@ -1,0 +1,44 @@
+[22:10:49] ► youtube par ek item song chala
+Plan: Open Google Chrome browser → Go to youtube.com → Search for the song 'item song' → Select a suitable video from the search results → Play the selected video
+Provider: OpenRouter
+📷 Scan full_screen → 133 ─0 elements [SAME SCREEN]
+◆ Step 1/0 [full_screen]
+No Chrome window detected in title or taskbar, so open Chrome via Start Menu using Win key and typing.
+✓ No Chrome window detected yet
+press(win) → type(chrome) → press(enter)
+✓ 3 OK
+📷 Scan full_screen → 33 ▼100 elements
+◆ Step 2/0 [full_screen]
+Pressed Win key to open Start Menu to launch Chrome as no Chrome window detected yet.
+✓ No Chrome window detected in title or taskbar
+press(win)
+✓ 1 OK
+📷 Scan full_screen → 80 ▲47 elements
+◆ Step 3/0 [full_screen]
+Chrome not opened via start menu twice, now will open Chrome from taskbar if present.
+✓ Window title or UI structure of Chrome visible
+click_element(12) → wait
+✓ 2 OK
+📷 Scan full_screen → 41 ▼39 elements
+◆ Step 4/0 [full_screen]
+No Chrome window detected in title or taskbar, so I will open Chrome via Start menu using Win key and typing.
+✓ No Chrome window or taskbar icon detected
+press(win) → type(chrome) → press(enter)
+✓ 3 OK
+📷 Scan full_screen → 39 ▼2 elements [SAME SCREEN]
+◆ Step 5/0 [full_screen]
+Chrome is open as indicated by Chrome UI elements, so next step is to click the address bar to go to youtube.com.
+✓ Chrome UI elements visible, address bar present
+click_element(8)
+✓ 1 OK
+📷 Scan full_screen → 53 ▲14 elements
+◆ Step 6/0 [full_screen]
+Chrome is open with a new tab; click the address bar to enter youtube.com URyoutube.comL.
+✓ Window title or URL bar indicating YouTube
+click_element(5) → type(youtube.com) → press(enter)
+✓ 3 OK
+✖ Task error — 6 steps, 27.4s
+
+ye last me 1 sec se upar ki timing aayi eese kam karo timing important hai hamare model ko bahut fast banana hai . maine tumhe ek taraf ocr data and
+
+aur tum khud logs dekho ye model ko samajh hi nhi aa rha hai kuch bhu youtube par kuch search bhi nhi kar hi nhi pa rh ahai ek simple sa task bhi nhi kar pa rha hai

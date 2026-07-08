@@ -1,0 +1,318 @@
+✓] Super Admin Access Confirmed!
+    Integrity Level: High (Administrator)
+[✓] Fail-safe ENABLED — Mouse top-left corner = Emergency Stop
+C:\Users\hacke\Downloads\webagent-1(2)\webagent-1\windows-agent\src\modules\gemini_client.py:24: FutureWarning:
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+[OCR] Using Windows native OCR (winocr) — no model load, instant
+[OCR] Backend 'winocr' ready in 0.00s (cached for future calls with same settings)
+    OCR: 99 elements  (189ms)
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 62 elements  (181ms)
+[→] Hotkey: win+r
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 79 elements  (149ms)
+[→] Type: 'chrome'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 56 elements  (288ms)
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 80 elements  (173ms)
+[→] Click(348, 556) [left]
+[→] Type: 'youtube.com'
+[→] KeyPress: enter
+
+[→] Scanning active window: 'New Tab - Google Chrome'  [mode: deep+OCR]
+    UIA: 24 elements | screenshot ready  (1976ms)
+    Color detection: done  (3ms)
+    OCR: 19 new elements  (95ms)
+[✓] Done: 42 total elements  (2075ms)
+[→] Click(294, 116) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 86 elements  (280ms)
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 73 elements  (148ms)
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 70 elements  (150ms)
+[→] Click(1689, 784) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (163ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (150ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (143ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (134ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (124ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (142ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (136ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (144ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (123ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 69 elements  (247ms)
+[→] Click(1678, 766) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 70 elements  (159ms)
+[→] Click(1678, 784) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 91 elements  (184ms)
+[→] Click(217, 188) [left]
+
+[→] Scanning active window: '(10) YouTube - Google Chrome'  [mode: deep+OCR]
+    UIA: 71 elements | screenshot ready  (1134ms)
+    Color detection: done  (2ms)
+    OCR: 10 new elements  (77ms)
+[✓] Done: 81 total elements  (1213ms)
+[→] Click(497, 187) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 91 elements  (205ms)
+[→] Hotkey: win
+[→] Type: 'youtube'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 89 elements  (415ms)
+[→] Click(222, 187) [left]
+[→] Type: 'Round2Hell'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 43 elements  (371ms)
+[→] Click(559, 186) [left]
+[→] Type: 'Round2Hell'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 45 elements  (449ms)
+[→] Click(583, 186) [left]
+
+[→] Scanning active window: 'YouTube - Round2Hell - YouTube'  [mode: deep+OCR]
+    UIA: 19 elements | screenshot ready  (748ms)
+    Color detection: done  (1ms)
+    OCR: 51 new elements  (119ms)
+[✓] Done: 70 total elements  (867ms)
+[→] Click(645, 324) [left]
+
+[→] Scanning active window: 'YouTube - Round2Hell - YouTube'  [mode: deep+OCR]
+    UIA: 24 elements | screenshot ready  (648ms)
+    Color detection: done  (0ms)
+    OCR: 40 new elements  (105ms)
+[✓] Done: 64 total elements  (755ms)
+[→] Click(631, 186) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 72 elements  (169ms)
+[→] Click(644, 262) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 62 elements  (193ms)
+[→] Click(1431, 540) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 31 elements  (347ms)
+[→] Click(631, 186) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 78 elements  (258ms)
+[→] Click(586, 23) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 77 elements  (211ms)
+[→] Click(586, 23) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 74 elements  (204ms)
+[→] Click(586, 23) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 76 elements  (306ms)
+[→] Click(586, 23) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR: 75 elements  (258ms)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

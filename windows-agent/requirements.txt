@@ -1,0 +1,65 @@
+# Windows Control Agent — Phase 1 Dependencies
+# Install karo: pip install -r requirements.txt
+#
+# Fast mode only (UIA + Color):
+#   pip install -r requirements.txt
+#
+# Deep mode (+ OCR):
+#   pip install -r requirements.txt
+#   pip install easyocr          ← recommended (auto-downloads models)
+#   # YA (faster on CPU):
+#   pip install paddlepaddle paddleocr
+
+# ── Core Automation ───────────────────────────────────────────────────────────
+pyautogui>=0.9.54          # Mouse + keyboard automation
+pynput>=1.7.6              # Low-level input events listener
+
+# ── Windows UIA / Accessibility ───────────────────────────────────────────────
+pywinauto>=0.6.8           # Windows UI Automation (UIA backend)
+comtypes>=1.2.0            # Windows COM interface (pywinauto dependency)
+
+# ── Screenshot + Color Vision ──────────────────────────────────────────────────
+Pillow>=10.0.0             # ImageGrab screenshot + pixel sampling
+numpy>=1.24.0              # Numpy array se fast color detection (batch sampling)
+opencv-python-headless>=4.8.0  # Image preprocessing for OCR (headless = GUI nahi)
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+pyperclip>=1.8.2           # Unicode clipboard support for type_text()
+
+# ── OCR backends (koi EK enable karo — speed priority niche di gayi hai) ─────
+#
+# 1) FASTEST — Windows native OCR (koi model load nahi, ~50-200ms):
+#    pip install winocr
+#    (Windows 10/11 only, requires winrt packages — pip auto-resolve karta hai)
+#
+# 2) GPU accelerated — NVIDIA GPU par sabse accurate, tez:
+#    pip install easyocr
+#    # NVIDIA GPU (CUDA) ke liye — pehle CUDA-enabled torch install karo:
+#    pip install torch --index-url https://download.pytorch.org/whl/cu121
+#    # (CPU-only fallback: pip install torch)
+#
+# 3) CPU alternative — easyocr se 2-3x fast on CPU:
+#    pip install paddlepaddle paddleocr
+#
+# App khud auto-detect karta hai: winocr > easyocr(gpu) > paddleocr > easyocr(cpu)
+# `--ocr-backend` aur `--ocr-gpu` flags se override kar sakte ho.
+winocr>=0.0.15; sys_platform == "win32"
+# easyocr>=1.7.0
+# paddlepaddle>=2.5.0
+# paddleocr>=2.7.0
+
+# ── Build Tool (.exe banana ke liye) ─────────────────────────────────────────
+pyinstaller>=6.0.0         # .exe build karne ke liye
+
+# ── Phase 2 — AI Desktop Control ─────────────────────────────────────────────
+google-genai>=0.7.0          # Gemini API — NEW non-deprecated SDK (google.genai)
+# google-generativeai — DEPRECATED, do NOT install (conflicts with google-genai)
+openai>=1.0.0                # OpenRouter ke liye (OpenAI-compatible SDK)
+pywin32>=306                 # pythoncom — COM STA apartment init (WinRT/pywinauto thread safety)
+# API keys kabhi requirements/code mein nahi — GUI Settings se local machine par save hoti hain.
+# Gemini key: aistudio.google.com/apikey
+# OpenRouter key: openrouter.ai/keys  (Gemini, Claude, GPT-4o, Llama sab ek jagah)
+
+# ── Phase 3 Ready (abhi install karne ki zaroorat nahi) ───────────────────────
+# websockets>=12.0         # Real-time agent communication
+# requests>=2.31.0         # REST API calls

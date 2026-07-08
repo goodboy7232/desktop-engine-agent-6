@@ -1,0 +1,230 @@
+Main ise kuch is tarah design karta:
+
+User Goal
+      │
+      ▼
+Planner
+      │
+      ▼
+High Level Plan
+(Open Chrome)
+(Open YouTube)
+(Search Round2Hell)
+(Open latest video)
+(Play video)
+      │
+      ▼
+Current State Reader
+(UIA + OCR + Vision)
+      │
+      ▼
+World State
+      │
+      ▼
+Decision Engine
+      │
+      ▼
+Next Action
+      │
+      ▼
+Executor
+      │
+      ▼
+Screen Read Again
+      │
+      ▼
+Goal Reached?
+      │
+   Yes ───► Stop
+      │
+      No
+      ▼
+Next Decision
+Sabse important cheez
+
+Planner sirf ek baar chale.
+
+Example:
+
+Task:
+
+"Chrome me latest news kholo."
+
+Planner banaye:
+
+1. Chrome open karo
+2. Google News kholo
+3. Latest headlines verify karo
+4. Finish
+
+Uske baad har step par planner dobara na chale.
+
+Har step par sirf:
+
+Current State
+
+↓
+
+Agla action
+
+Ye bahut fast hoga.
+
+World State bahut important hai
+
+Har scan ke baad ek state object banao.
+
+Example:
+
+{
+  "app": "Chrome",
+  "window": "Google Search",
+  "url": "https://www.google.com",
+  "focused": "Search Box",
+  "elements": [...],
+  "completed": [
+    "Chrome Open"
+  ]
+}
+
+Ab AI ko yaad rahega:
+
+✅ Chrome open ho chuka hai.
+
+Woh dobara Chrome open nahi karega.
+
+Goal Tracker
+
+Har subgoal ka status rakho.
+
+Open Chrome
+
+✅ Done
+
+↓
+
+Open YouTube
+
+❌ Pending
+
+↓
+
+Search
+
+❌ Pending
+
+↓
+
+Play Video
+
+❌ Pending
+
+Aaj tumhare logs me problem ye thi ki AI ko pata hi nahi tha kis stage par hai.
+
+Verification
+
+Har action ke baad sirf ye pucho:
+
+Kya expected change hua?
+
+YES
+
+↓
+
+Next step
+
+NO
+
+↓
+
+Alternative action
+
+Example:
+
+Click Chrome
+
+↓
+
+Chrome khula?
+
+↓
+
+No
+
+↓
+
+Win + S
+
+↓
+
+Type Chrome
+
+Na ki:
+
+Click Chrome
+
+↓
+
+Click Chrome
+
+↓
+
+Click Chrome
+Retry Rule
+
+Ek action maximum 2 baar.
+
+Uske baad:
+
+Current strategy failed.
+
+Try another strategy.
+Main ek aur cheez add karta
+
+Planner ko confidence score dene do.
+
+Example:
+
+Task
+
+↓
+
+Plan
+
+↓
+
+Confidence
+
+86%
+
+Agar confidence 40% se kam hai:
+
+More information needed.
+
+Read screen again.
+
+Isse hallucination bahut kam hogi.
+
+Meri ek recommendation aur hai
+
+Planner ko har step me LLM se mat banwao.
+
+Sirf start me:
+
+Task
+
+↓
+
+High Level Plan
+
+Uske baad har loop me LLM ko sirf ye do:
+
+Original goal
+Current world state
+Completed subgoals
+Last action + result
+
+Aur pucho:
+
+"Next best action kya hai?"
+
+Ye architecture OpenAI Operator aur Microsoft ke recent computer-use agents ki planning philosophy ke kaafi close hai: high-level plan stable rehta hai, jabki execution current state ke hisaab se adapt hota rehta hai.

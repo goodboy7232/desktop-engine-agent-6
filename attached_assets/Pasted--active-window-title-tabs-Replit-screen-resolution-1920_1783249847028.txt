@@ -1,0 +1,2713 @@
+{
+  "active_window_title": "tabs - Replit",
+  "screen_resolution": [
+    1920,
+    1080
+  ],
+  "window_rect": [
+    -9,
+    -9,
+    1929,
+    1029
+  ],
+  "captured_at": "2026-07-05T16:25:24.552944",
+  "mode": "deep+OCR",
+  "capture_time_ms": 62195.1,
+  "element_count": 104,
+  "uia_count": 12,
+  "ocr_count": 92,
+  "elements": [
+    {
+      "element_id": 0,
+      "source": "UIA",
+      "type": "Window",
+      "name": "tabs - Replit",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 0,
+      "bbox": {
+        "x": -9,
+        "y": -9,
+        "width": 1938,
+        "height": 1038
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 1,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": false,
+      "visible": true,
+      "depth": 1,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1020
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 2,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "tabs - Replit",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 1,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1921,
+        "height": 1022
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 3,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 2,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1921,
+        "height": 1022
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 4,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1921,
+        "height": 1022
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 5,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 1727,
+        "y": 0,
+        "width": 194,
+        "height": 57
+      },
+      "color": {
+        "hex": "#0F1017",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          15,
+          16,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 6,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Minimize",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1727,
+        "y": 0,
+        "width": 65,
+        "height": 57
+      },
+      "color": {
+        "hex": "#0F1017",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          15,
+          16,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 7,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Restore",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1791,
+        "y": 0,
+        "width": 66,
+        "height": 57
+      },
+      "color": {
+        "hex": "#0F1017",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          15,
+          16,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 8,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Close",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1856,
+        "y": 0,
+        "width": 65,
+        "height": 57
+      },
+      "color": {
+        "hex": "#E6E8ED",
+        "name": "White",
+        "rgb": [
+          230,
+          232,
+          237
+        ]
+      }
+    },
+    {
+      "element_id": 9,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1921,
+        "height": 1022
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 10,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1921,
+        "height": 1022
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 11,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1921,
+        "height": 1022
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 12,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Windows Control Agent",
+      "confidence": 0.947,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 61,
+        "y": 17,
+        "width": 184,
+        "height": 24
+      },
+      "color": {
+        "hex": "#252527",
+        "name": "VS Code Panel",
+        "rgb": [
+          37,
+          37,
+          39
+        ]
+      }
+    },
+    {
+      "element_id": 13,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Windows Control Agent",
+      "confidence": 0.922,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 77,
+        "y": 73,
+        "width": 216,
+        "height": 26
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 14,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "62%",
+      "confidence": 0.997,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 396,
+        "y": 78,
+        "width": 36,
+        "height": 16
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 15,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Upgrade",
+      "confidence": 0.626,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 479,
+        "y": 75,
+        "width": 72,
+        "height": 24
+      },
+      "color": {
+        "hex": "#BBDCFC",
+        "name": "Silver",
+        "rgb": [
+          187,
+          220,
+          252
+        ]
+      }
+    },
+    {
+      "element_id": 16,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Preview",
+      "confidence": 0.898,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 751,
+        "y": 73,
+        "width": 78,
+        "height": 24
+      },
+      "color": {
+        "hex": "#ACD0D7",
+        "name": "Silver",
+        "rgb": [
+          172,
+          208,
+          215
+        ]
+      }
+    },
+    {
+      "element_id": 17,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "replit md",
+      "confidence": 0.484,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 923,
+        "y": 73,
+        "width": 86,
+        "height": 26
+      },
+      "color": {
+        "hex": "#252527",
+        "name": "VS Code Panel",
+        "rgb": [
+          37,
+          37,
+          39
+        ]
+      }
+    },
+    {
+      "element_id": 18,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Invite",
+      "confidence": 0.997,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1692,
+        "y": 76,
+        "width": 46,
+        "height": 20
+      },
+      "color": {
+        "hex": "#AAAAAA",
+        "name": "Silver",
+        "rgb": [
+          170,
+          170,
+          170
+        ]
+      }
+    },
+    {
+      "element_id": 19,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Publish",
+      "confidence": 0.873,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1792,
+        "y": 76,
+        "width": 60,
+        "height": 18
+      },
+      "color": {
+        "hex": "#D6E9FC",
+        "name": "White",
+        "rgb": [
+          214,
+          233,
+          252
+        ]
+      }
+    },
+    {
+      "element_id": 20,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "replit md",
+      "confidence": 0.501,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 730,
+        "y": 124,
+        "width": 74,
+        "height": 20
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 21,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Open in Editor",
+      "confidence": 0.936,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1379,
+        "y": 121,
+        "width": 116,
+        "height": 24
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 22,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Scan har \u0968 3 second mein",
+      "confidence": 0.59,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 97,
+        "y": 137,
+        "width": 236,
+        "height": 24
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 23,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "L= File tree",
+      "confidence": 0.75,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1809,
+        "y": 133,
+        "width": 96,
+        "height": 24
+      },
+      "color": {
+        "hex": "#252527",
+        "name": "VS Code Panel",
+        "rgb": [
+          37,
+          37,
+          39
+        ]
+      }
+    },
+    {
+      "element_id": 24,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "GPU recommended",
+      "confidence": 0.542,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 387,
+        "y": 151,
+        "width": 180,
+        "height": 26
+      },
+      "color": {
+        "hex": "#E7E7E8",
+        "name": "White",
+        "rgb": [
+          231,
+          231,
+          232
+        ]
+      }
+    },
+    {
+      "element_id": 25,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "chahiye",
+      "confidence": 0.512,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 99,
+        "y": 169,
+        "width": 74,
+        "height": 26
+      },
+      "color": {
+        "hex": "#B7B7B8",
+        "name": "Silver",
+        "rgb": [
+          183,
+          183,
+          184
+        ]
+      }
+    },
+    {
+      "element_id": 26,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "[Project namel",
+      "confidence": 0.666,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 740,
+        "y": 176,
+        "width": 269,
+        "height": 54
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 27,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Search files",
+      "confidence": 0.639,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1517,
+        "y": 185,
+        "width": 108,
+        "height": 24
+      },
+      "color": {
+        "hex": "#28292A",
+        "name": "VS Code Panel",
+        "rgb": [
+          40,
+          41,
+          42
+        ]
+      }
+    },
+    {
+      "element_id": 28,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Scan occasionally chahiye",
+      "confidence": 0.587,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 97,
+        "y": 221,
+        "width": 236,
+        "height": 28
+      },
+      "color": {
+        "hex": "#CDCDCE",
+        "name": "Silver",
+        "rgb": [
+          205,
+          205,
+          206
+        ]
+      }
+    },
+    {
+      "element_id": 29,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "CPU enough hai",
+      "confidence": 0.855,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 387,
+        "y": 223,
+        "width": 150,
+        "height": 28
+      },
+      "color": {
+        "hex": "#1A1B1B",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          26,
+          27,
+          27
+        ]
+      }
+    },
+    {
+      "element_id": 30,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "artifacts",
+      "confidence": 0.767,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1544,
+        "y": 237,
+        "width": 79,
+        "height": 26
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 31,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Replace the heading above with the projects name, and this line with one",
+      "confidence": 0.688,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 745,
+        "y": 261,
+        "width": 640,
+        "height": 30
+      },
+      "color": {
+        "hex": "#E4E4E5",
+        "name": "White",
+        "rgb": [
+          228,
+          228,
+          229
+        ]
+      }
+    },
+    {
+      "element_id": 32,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "attached assets",
+      "confidence": 0.536,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1545,
+        "y": 278,
+        "width": 152,
+        "height": 25
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 33,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "GPU pros:",
+      "confidence": 0.632,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 81,
+        "y": 289,
+        "width": 96,
+        "height": 26
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 34,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "sentence",
+      "confidence": 0.75,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 744,
+        "y": 298,
+        "width": 86,
+        "height": 20
+      },
+      "color": {
+        "hex": "#ECECED",
+        "name": "White",
+        "rgb": [
+          236,
+          236,
+          237
+        ]
+      }
+    },
+    {
+      "element_id": 35,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "describing what this app does for users",
+      "confidence": 0.472,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 828,
+        "y": 291,
+        "width": 353,
+        "height": 32
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 36,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "lib",
+      "confidence": 0.893,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1545,
+        "y": 317,
+        "width": 28,
+        "height": 24
+      },
+      "color": {
+        "hex": "#9D9D9E",
+        "name": "Gray",
+        "rgb": [
+          157,
+          157,
+          158
+        ]
+      }
+    },
+    {
+      "element_id": 37,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "EasyOCR deep mode 1 \u0969s se \u0969O\u0966O 8OOms ho sakta hai",
+      "confidence": 0.496,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 102,
+        "y": 342,
+        "width": 479,
+        "height": 30
+      },
+      "color": {
+        "hex": "#EDEDEE",
+        "name": "White",
+        "rgb": [
+          237,
+          237,
+          238
+        ]
+      }
+    },
+    {
+      "element_id": 38,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "scripts",
+      "confidence": 1.0,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1545,
+        "y": 359,
+        "width": 68,
+        "height": 24
+      },
+      "color": {
+        "hex": "#515252",
+        "name": "Dark Gray",
+        "rgb": [
+          81,
+          82,
+          82
+        ]
+      }
+    },
+    {
+      "element_id": 39,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Real time agent ke liye best",
+      "confidence": 0.468,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 103,
+        "y": 381,
+        "width": 248,
+        "height": 29
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 40,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Run & Operate",
+      "confidence": 0.622,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 744,
+        "y": 372,
+        "width": 202,
+        "height": 38
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 41,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "windows agent",
+      "confidence": 0.493,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1545,
+        "y": 397,
+        "width": 144,
+        "height": 29
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 42,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "CPU pros:",
+      "confidence": 0.666,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 81,
+        "y": 435,
+        "width": 96,
+        "height": 26
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 43,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "pnpm",
+      "confidence": 0.493,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 772,
+        "y": 452,
+        "width": 50,
+        "height": 20
+      },
+      "color": {
+        "hex": "#414143",
+        "name": "Dark Gray",
+        "rgb": [
+          65,
+          65,
+          67
+        ]
+      }
+    },
+    {
+      "element_id": 44,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "filter",
+      "confidence": 0.961,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 848,
+        "y": 448,
+        "width": 70,
+        "height": 20
+      },
+      "color": {
+        "hex": "#252527",
+        "name": "VS Code Panel",
+        "rgb": [
+          37,
+          37,
+          39
+        ]
+      }
+    },
+    {
+      "element_id": 45,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "@workspace /api - server",
+      "confidence": 0.779,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 925,
+        "y": 449,
+        "width": 236,
+        "height": 24
+      },
+      "color": {
+        "hex": "#9B9C9E",
+        "name": "Gray",
+        "rgb": [
+          155,
+          156,
+          158
+        ]
+      }
+    },
+    {
+      "element_id": 46,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "dev",
+      "confidence": 0.914,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1214,
+        "y": 452,
+        "width": 36,
+        "height": 16
+      },
+      "color": {
+        "hex": "#B2B3B5",
+        "name": "Silver",
+        "rgb": [
+          178,
+          179,
+          181
+        ]
+      }
+    },
+    {
+      "element_id": 47,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "run the API",
+      "confidence": 0.515,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1276,
+        "y": 448,
+        "width": 104,
+        "height": 20
+      },
+      "color": {
+        "hex": "#B8B8B8",
+        "name": "Silver",
+        "rgb": [
+          184,
+          184,
+          184
+        ]
+      }
+    },
+    {
+      "element_id": 48,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "assets",
+      "confidence": 0.948,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1563,
+        "y": 437,
+        "width": 62,
+        "height": 24
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 49,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "SrC",
+      "confidence": 0.762,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1564,
+        "y": 482,
+        "width": 32,
+        "height": 18
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 50,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Koi extra install nahi chahiye",
+      "confidence": 0.568,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 103,
+        "y": 489,
+        "width": 252,
+        "height": 28
+      },
+      "color": {
+        "hex": "#B7B7B7",
+        "name": "Silver",
+        "rgb": [
+          183,
+          183,
+          183
+        ]
+      }
+    },
+    {
+      "element_id": 51,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "pnpm",
+      "confidence": 0.493,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 772,
+        "y": 524,
+        "width": 50,
+        "height": 20
+      },
+      "color": {
+        "hex": "#414143",
+        "name": "Dark Gray",
+        "rgb": [
+          65,
+          65,
+          67
+        ]
+      }
+    },
+    {
+      "element_id": 52,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "run",
+      "confidence": 0.811,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 830,
+        "y": 526,
+        "width": 34,
+        "height": 14
+      },
+      "color": {
+        "hex": "#414143",
+        "name": "Dark Gray",
+        "rgb": [
+          65,
+          65,
+          67
+        ]
+      }
+    },
+    {
+      "element_id": 53,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "typecheck",
+      "confidence": 1.0,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 870,
+        "y": 517,
+        "width": 107,
+        "height": 29
+      },
+      "color": {
+        "hex": "#252527",
+        "name": "VS Code Panel",
+        "rgb": [
+          37,
+          37,
+          39
+        ]
+      }
+    },
+    {
+      "element_id": 54,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "full typecheck across all packages",
+      "confidence": 0.632,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 999,
+        "y": 517,
+        "width": 304,
+        "height": 29
+      },
+      "color": {
+        "hex": "#8A8A8A",
+        "name": "Gray",
+        "rgb": [
+          138,
+          138,
+          138
+        ]
+      }
+    },
+    {
+      "element_id": 55,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "gui",
+      "confidence": 1.0,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1579,
+        "y": 517,
+        "width": 34,
+        "height": 26
+      },
+      "color": {
+        "hex": "#D5D6D7",
+        "name": "Silver",
+        "rgb": [
+          213,
+          214,
+          215
+        ]
+      }
+    },
+    {
+      "element_id": 56,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Portable",
+      "confidence": 0.982,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 103,
+        "y": 567,
+        "width": 82,
+        "height": 24
+      },
+      "color": {
+        "hex": "#939393",
+        "name": "Gray",
+        "rgb": [
+          147,
+          147,
+          147
+        ]
+      }
+    },
+    {
+      "element_id": 57,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "exe   build ke liye CPU reliable hai",
+      "confidence": 0.508,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 201,
+        "y": 567,
+        "width": 294,
+        "height": 26
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 58,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "pnpm",
+      "confidence": 0.996,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 772,
+        "y": 564,
+        "width": 50,
+        "height": 20
+      },
+      "color": {
+        "hex": "#414143",
+        "name": "Dark Gray",
+        "rgb": [
+          65,
+          65,
+          67
+        ]
+      }
+    },
+    {
+      "element_id": 59,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "run   build",
+      "confidence": 0.698,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 829,
+        "y": 559,
+        "width": 104,
+        "height": 24
+      },
+      "color": {
+        "hex": "#969798",
+        "name": "Gray",
+        "rgb": [
+          150,
+          151,
+          152
+        ]
+      }
+    },
+    {
+      "element_id": 60,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "typecheck",
+      "confidence": 0.798,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 954,
+        "y": 557,
+        "width": 101,
+        "height": 28
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 61,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "build all packages",
+      "confidence": 0.771,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1067,
+        "y": 559,
+        "width": 162,
+        "height": 28
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 62,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "modules",
+      "confidence": 0.972,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1581,
+        "y": 555,
+        "width": 80,
+        "height": 24
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 63,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "pnpm",
+      "confidence": 0.996,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 772,
+        "y": 604,
+        "width": 50,
+        "height": 20
+      },
+      "color": {
+        "hex": "#414143",
+        "name": "Dark Gray",
+        "rgb": [
+          65,
+          65,
+          67
+        ]
+      }
+    },
+    {
+      "element_id": 64,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "-filter",
+      "confidence": 0.489,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 838,
+        "y": 602,
+        "width": 80,
+        "height": 20
+      },
+      "color": {
+        "hex": "#575759",
+        "name": "Dark Gray",
+        "rgb": [
+          87,
+          87,
+          89
+        ]
+      }
+    },
+    {
+      "element_id": 65,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "@workspace /api - spec",
+      "confidence": 0.877,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 925,
+        "y": 601,
+        "width": 216,
+        "height": 24
+      },
+      "color": {
+        "hex": "#B2B3B5",
+        "name": "Silver",
+        "rgb": [
+          178,
+          179,
+          181
+        ]
+      }
+    },
+    {
+      "element_id": 66,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "run",
+      "confidence": 0.989,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1148,
+        "y": 606,
+        "width": 36,
+        "height": 16
+      },
+      "color": {
+        "hex": "#252527",
+        "name": "VS Code Panel",
+        "rgb": [
+          37,
+          37,
+          39
+        ]
+      }
+    },
+    {
+      "element_id": 67,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "codegen",
+      "confidence": 0.716,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1188,
+        "y": 599,
+        "width": 85,
+        "height": 27
+      },
+      "color": {
+        "hex": "#414143",
+        "name": "Dark Gray",
+        "rgb": [
+          65,
+          65,
+          67
+        ]
+      }
+    },
+    {
+      "element_id": 68,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "regenerate",
+      "confidence": 0.81,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1296,
+        "y": 600,
+        "width": 103,
+        "height": 27
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 69,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "main py",
+      "confidence": 0.887,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1578,
+        "y": 592,
+        "width": 78,
+        "height": 30
+      },
+      "color": {
+        "hex": "#6E6E6F",
+        "name": "Gray",
+        "rgb": [
+          110,
+          110,
+          111
+        ]
+      }
+    },
+    {
+      "element_id": 70,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Mera suggestion: Pehle CPU se test karo. Agar deep mode scan >\u0969s",
+      "confidence": 0.568,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 81,
+        "y": 621,
+        "width": 596,
+        "height": 29
+      },
+      "color": {
+        "hex": "#D9D9DA",
+        "name": "Silver",
+        "rgb": [
+          217,
+          217,
+          218
+        ]
+      }
+    },
+    {
+      "element_id": 71,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "API hooks and Zod schemas from the OpenAPI spec",
+      "confidence": 0.703,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 767,
+        "y": 630,
+        "width": 460,
+        "height": 29
+      },
+      "color": {
+        "hex": "#A3A3A4",
+        "name": "Silver",
+        "rgb": [
+          163,
+          163,
+          164
+        ]
+      }
+    },
+    {
+      "element_id": 72,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "build bat",
+      "confidence": 0.494,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1564,
+        "y": 636,
+        "width": 82,
+        "height": 20
+      },
+      "color": {
+        "hex": "#737374",
+        "name": "Gray",
+        "rgb": [
+          115,
+          115,
+          116
+        ]
+      }
+    },
+    {
+      "element_id": 73,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "le raha hai aur tumhare paas NVIDIA GPU hai, tab GPU switch karo.",
+      "confidence": 0.727,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 79,
+        "y": 653,
+        "width": 588,
+        "height": 28
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 74,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "pnpm",
+      "confidence": 0.493,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 772,
+        "y": 678,
+        "width": 50,
+        "height": 20
+      },
+      "color": {
+        "hex": "#414143",
+        "name": "Dark Gray",
+        "rgb": [
+          65,
+          65,
+          67
+        ]
+      }
+    },
+    {
+      "element_id": 75,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "-flter",
+      "confidence": 0.868,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 840,
+        "y": 676,
+        "width": 78,
+        "height": 18
+      },
+      "color": {
+        "hex": "#ADAEB0",
+        "name": "Silver",
+        "rgb": [
+          173,
+          174,
+          176
+        ]
+      }
+    },
+    {
+      "element_id": 76,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "@workspace/db",
+      "confidence": 0.908,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 925,
+        "y": 675,
+        "width": 150,
+        "height": 24
+      },
+      "color": {
+        "hex": "#252527",
+        "name": "VS Code Panel",
+        "rgb": [
+          37,
+          37,
+          39
+        ]
+      }
+    },
+    {
+      "element_id": 77,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "push",
+      "confidence": 1.0,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1122,
+        "y": 674,
+        "width": 53,
+        "height": 25
+      },
+      "color": {
+        "hex": "#252527",
+        "name": "VS Code Panel",
+        "rgb": [
+          37,
+          37,
+          39
+        ]
+      }
+    },
+    {
+      "element_id": 78,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "DB schema changes",
+      "confidence": 0.749,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1247,
+        "y": 671,
+        "width": 186,
+        "height": 29
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 79,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "build spec",
+      "confidence": 0.423,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1562,
+        "y": 671,
+        "width": 97,
+        "height": 29
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 80,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Agar GPU enable karna hai, main code mein configurable flag bana",
+      "confidence": 0.42,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 81,
+        "y": 705,
+        "width": 584,
+        "height": 32
+      },
+      "color": {
+        "hex": "#ECECED",
+        "name": "White",
+        "rgb": [
+          236,
+          236,
+          237
+        ]
+      }
+    },
+    {
+      "element_id": 81,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "(dev only",
+      "confidence": 0.962,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 765,
+        "y": 705,
+        "width": 90,
+        "height": 26
+      },
+      "color": {
+        "hex": "#9C9C9D",
+        "name": "Gray",
+        "rgb": [
+          156,
+          156,
+          157
+        ]
+      }
+    },
+    {
+      "element_id": 82,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "READMEmd",
+      "confidence": 0.854,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1563,
+        "y": 713,
+        "width": 124,
+        "height": 24
+      },
+      "color": {
+        "hex": "#D2D3D4",
+        "name": "Silver",
+        "rgb": [
+          210,
+          211,
+          212
+        ]
+      }
+    },
+    {
+      "element_id": 83,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "sakta hoon",
+      "confidence": 0.863,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 79,
+        "y": 743,
+        "width": 104,
+        "height": 24
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 84,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "gpu=False   ko setting ya CLI arg se controllable.",
+      "confidence": 0.552,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 206,
+        "y": 739,
+        "width": 431,
+        "height": 30
+      },
+      "color": {
+        "hex": "#3D3D3D",
+        "name": "Dark Gray",
+        "rgb": [
+          61,
+          61,
+          61
+        ]
+      }
+    },
+    {
+      "element_id": 85,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Required env: DATABASE_URL",
+      "confidence": 0.493,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 765,
+        "y": 745,
+        "width": 268,
+        "height": 24
+      },
+      "color": {
+        "hex": "#252527",
+        "name": "VS Code Panel",
+        "rgb": [
+          37,
+          37,
+          39
+        ]
+      }
+    },
+    {
+      "element_id": 86,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Postgres connection string",
+      "confidence": 0.912,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1059,
+        "y": 743,
+        "width": 241,
+        "height": 28
+      },
+      "color": {
+        "hex": "#E3E3E4",
+        "name": "White",
+        "rgb": [
+          227,
+          227,
+          228
+        ]
+      }
+    },
+    {
+      "element_id": 87,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "requirements txt",
+      "confidence": 0.728,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1561,
+        "y": 753,
+        "width": 152,
+        "height": 24
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 88,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Chahiye?",
+      "confidence": 0.639,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 81,
+        "y": 775,
+        "width": 86,
+        "height": 26
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 89,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "version _info txt",
+      "confidence": 0.407,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1561,
+        "y": 791,
+        "width": 142,
+        "height": 26
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 90,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Worked for \u0967\u096a seconds",
+      "confidence": 0.591,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 129,
+        "y": 829,
+        "width": 204,
+        "height": 24
+      },
+      "color": {
+        "hex": "#1E1E1F",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          30,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "element_id": 91,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Stack",
+      "confidence": 0.691,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 743,
+        "y": 823,
+        "width": 86,
+        "height": 32
+      },
+      "color": {
+        "hex": "#EDEDEE",
+        "name": "White",
+        "rgb": [
+          237,
+          237,
+          238
+        ]
+      }
+    },
+    {
+      "element_id": 92,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "replit md",
+      "confidence": 0.505,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1545,
+        "y": 833,
+        "width": 86,
+        "height": 26
+      },
+      "color": {
+        "hex": "#565658",
+        "name": "Dark Gray",
+        "rgb": [
+          86,
+          86,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 93,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "tsconfig base json",
+      "confidence": 0.895,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1545,
+        "y": 870,
+        "width": 166,
+        "height": 29
+      },
+      "color": {
+        "hex": "#515252",
+        "name": "Dark Gray",
+        "rgb": [
+          81,
+          82,
+          82
+        ]
+      }
+    },
+    {
+      "element_id": 94,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "pnpm workspaces, Node js \u0968\u096a, TypeScript 5.\u096f",
+      "confidence": 0.585,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 765,
+        "y": 893,
+        "width": 404,
+        "height": 28
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 95,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Message Agent...",
+      "confidence": 0.734,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 86,
+        "y": 918,
+        "width": 159,
+        "height": 27
+      },
+      "color": {
+        "hex": "#828486",
+        "name": "Gray",
+        "rgb": [
+          130,
+          132,
+          134
+        ]
+      }
+    },
+    {
+      "element_id": 96,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "tsconfig json",
+      "confidence": 0.799,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1543,
+        "y": 911,
+        "width": 122,
+        "height": 28
+      },
+      "color": {
+        "hex": "#3D3D3E",
+        "name": "Dark Gray",
+        "rgb": [
+          61,
+          61,
+          62
+        ]
+      }
+    },
+    {
+      "element_id": 97,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "API: Express 5",
+      "confidence": 0.88,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 765,
+        "y": 930,
+        "width": 134,
+        "height": 30
+      },
+      "color": {
+        "hex": "#B8B8B8",
+        "name": "Silver",
+        "rgb": [
+          184,
+          184,
+          184
+        ]
+      }
+    },
+    {
+      "element_id": 98,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Lite",
+      "confidence": 0.586,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 462,
+        "y": 978,
+        "width": 34,
+        "height": 18
+      },
+      "color": {
+        "hex": "#454547",
+        "name": "Dark Gray",
+        "rgb": [
+          69,
+          69,
+          71
+        ]
+      }
+    },
+    {
+      "element_id": 99,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Plan",
+      "confidence": 0.639,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 560,
+        "y": 976,
+        "width": 38,
+        "height": 20
+      },
+      "color": {
+        "hex": "#CDCDCF",
+        "name": "Silver",
+        "rgb": [
+          205,
+          205,
+          207
+        ]
+      }
+    },
+    {
+      "element_id": 100,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "DB: PostgreSQL + Drizzle ORM",
+      "confidence": 0.857,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 765,
+        "y": 969,
+        "width": 280,
+        "height": 28
+      },
+      "color": {
+        "hex": "#222223",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          34,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 101,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Packager files",
+      "confidence": 0.847,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1514,
+        "y": 966,
+        "width": 111,
+        "height": 26
+      },
+      "color": {
+        "hex": "#CFD0D1",
+        "name": "Silver",
+        "rgb": [
+          207,
+          208,
+          209
+        ]
+      }
+    },
+    {
+      "element_id": 102,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Library",
+      "confidence": 0.999,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1506,
+        "y": 128,
+        "width": 80,
+        "height": 36
+      },
+      "color": {
+        "hex": "#D5D6D1",
+        "name": "Silver",
+        "rgb": [
+          213,
+          214,
+          209
+        ]
+      }
+    },
+    {
+      "element_id": 103,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "push",
+      "confidence": 0.999,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1197,
+        "y": 672,
+        "width": 52,
+        "height": 26
+      },
+      "color": {
+        "hex": "#6C6C6D",
+        "name": "Gray",
+        "rgb": [
+          108,
+          108,
+          109
+        ]
+      }
+    }
+  ]
+}

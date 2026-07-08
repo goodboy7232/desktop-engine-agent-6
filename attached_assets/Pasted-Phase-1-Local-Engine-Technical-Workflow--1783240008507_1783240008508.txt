@@ -1,0 +1,147 @@
+Phase 1 (Local Engine) को स्क्रैच से बिल्ड करने का यह एकदम सटीक **Technical Workflow** है। इस फेज में हमारा पूरा फोकस बिना किसी AI के, विंडोज ओएस (Windows OS) के बैकएंड से डेटा निकालने और माउस-कीबोर्ड को सुपर एडमिन की तरह कंट्रोल करने पर होगा।
+
+इसे आप **3 कोर मॉड्यूल्स (Modules)** में डिवाइड करके कोड करेंगे:
+
+---
+
+# 🚀 Phase 1: Technical Workflow & Architecture
+
+```
+[Window State] ──► [1. Screen Scraper Module (UIA)] ──► Generates UI Tree (JSON)
+                                                                 │
+[Action Executed] ◄── [3. Input Automation Module] ◄─────────────┘
+                               ▲
+                               │ (Super Admin Trigger)
+                 [2. UAC Bypass Module]
+
+```
+
+---
+
+## 📋 Module 1: Super Admin Access (UAC Bypass)
+
+विंडोज के कड़े सुरक्षा नियमों के कारण, नॉर्मल पायथन स्क्रिप्ट्स टास्क मैनेजर, कमांड प्रॉम्प्ट (CMD) या एडमिनिस्ट्रेटर मोड में खुले ऐप्स पर माउस क्लिक नहीं कर पातीं। इसके लिए हमें स्क्रिप्ट को **Elevated Privileges** देने होंगे।
+
+### Implementation Steps:
+
+1. **Windows API Integration:** पायथन की इन-बिल्ट `ctypes` लाइब्रेरी का यूज़ करके चेक करें कि स्क्रिप्ट के पास एडमिन राइट्स हैं या नहीं।
+2. **Auto-Elevation Loop:** अगर स्क्रिप्ट नॉर्मल मोड में खुली है, तो वह खुद को बंद करके `ShellExecuteW` API के ज़रिए दोबारा "Run as Administrator" प्रॉम्ट के साथ रीस्टार्ट करेगी।
+
+### Prototype Code Snippet:
+
+```python
+import ctypes
+import sys
+
+def is_admin():
+    try:
+        return ctypes.windll.shell32.IsUserAnAdmin()
+    except:
+        return False
+
+def run_as_admin():
+    if is_admin():
+        print("[+] Running with Super Admin Access!")
+    else:
+        print("[-] Re-launching with Admin Privileges...")
+        # स्क्रिप्ट को दोबारा एडमिन मोड में ट्रिगर करना
+        ctypes.windll.shell32.ShellExecuteW(None, "runas", sys.executable, " ".join(sys.argv), None, 1)
+        sys.exit()
+
+if __name__ == "__main__":
+    run_as_admin()
+
+```
+
+---
+
+## 👁️ Module 2: Screen Scraper & JSON Generator (The Eyes)
+
+यह आपके प्रोजेक्ट का सबसे महत्वपूर्ण हिस्सा है। हम स्क्रीनशॉट (Pixels) भेजने के बजाय विंडोज के **Accessibility Framework** से सीधे एक्टिव विंडो का डेटा निकालेंगे। इसके लिए हम **`pywinauto`** (UIA Backend) का इस्तेमाल करेंगे।
+
+### Workflow:
+
+1. **Get Active Window:** सबसे पहले सिस्टम की उस विंडो को डिटेक्ट करना जो अभी स्क्रीन पर सामने खुली है (Active Foreground Window)।
+2. **Extract Elements:** उस विंडो के अंदर मौजूद सभी Children/Descendants (Buttons, TextBoxes, TabItems) को स्कैन करना।
+3. **Filter Visible Elements:** जो एलिमेंट्स स्क्रीन पर छिपे हुए हैं, उन्हें फ़िल्टर करके हटाना।
+4. **Coordinate Mapping:** हर एलिमेंट का `Control_Type`, `Text Name` और उसके सटीक बाउंडिंग बॉक्स कोऑर्डिनेट्स $(X, Y, \text{Width}, \text{Height})$ निकालना।
+5. **Output Raw JSON:** इस पूरे डेटा को एक हल्के (lightweight) JSON स्ट्रक्चर में बदल देना।
+
+### Target JSON Structure (जो बाद में AI को जाएगा):
+
+```json
+{
+  "active_window_title": "Notepad",
+  "screen_resolution": [1920, 1080],
+  "elements": [
+    {
+      "element_id": 0,
+      "type": "Button",
+      "name": "Close",
+      "clickable": true,
+      "bbox": {"x": 1880, "y": 10, "width": 40, "height": 30}
+    },
+    {
+      "element_id": 1,
+      "type": "Edit",
+      "name": "Text Editor",
+      "clickable": true,
+      "bbox": {"x": 50, "y": 100, "width": 1820, "height": 900}
+    }
+  ]
+}
+
+```
+
+---
+
+## 🖱️ Module 3: Input Automation Engine (The Hands)
+
+यह मॉड्यूल बाद में AI से मिलने वाले (या अभी टेस्टिंग के लिए आपके द्वारा दिए गए) कोऑर्डिनेट्स पर माउस और कीबोर्ड के एक्शन्स को परफेक्टली एग्जीक्यूट करेगा। इसके लिए हम **`pyautogui`** और **`pynput`** का यूज़ करेंगे।
+
+### Workflow:
+
+1. **Fail-Safe Mechanism:** कोड लिखते ही सबसे पहले `pyautogui.FAILSAFE = True` सेट करें। इससे अगर आपकी स्क्रिप्ट आउट ऑफ कंट्रोल हो जाए, तो आप माउस को स्क्रीन के बिल्कुल कोने (Corner) में ले जाकर स्क्रिप्ट को तुरंत क्रैश/स्टॉप कर सकते हैं।
+2. **Human-like Mouse Movement:** सीधे किसी पॉइंट पर झटका मारकर जाने के बजाय, माउस को `duration=0.3` या `0.5` सेकंड देकर स्मूथली मूव करें, ताकि ओएस इसे ब्लॉक न करे।
+3. **Keyboard Typing Layout:** टेक्स्ट टाइप करने के लिए `pyautogui.write()` और स्पेशल कीज़ (जैसे `Enter`, `Ctrl+T`) के लिए `pyautogui.hotkey()` के फंक्शन्स को रैप (Wrap) करना।
+
+### Core Execution Functions:
+
+```python
+import pyautogui
+import time
+
+pyautogui.FAILSAFE = True  # इमरजेंसी स्टॉप एक्टिवेटेड
+
+def execute_click(x, y):
+    # एलिमेंट के सेंटर पर क्लिक करने के लिए
+    pyautogui.moveTo(x, y, duration=0.3, easing=pyautogui.easeOutQuad)
+    pyautogui.click()
+
+def execute_typing(text_to_type):
+    # बिना किसी एरर के फास्ट टाइपिंग
+    pyautogui.write(text_to_type, interval=0.01)
+
+def execute_hotkey(key1, key2):
+    # शॉर्टकट्स के लिए (जैसे नया टैब खोलना)
+    pyautogui.hotkey(key1, key2)
+
+```
+
+---
+
+## 🎯 Phase 1 का टेस्टिंग प्लान (How to Test)
+
+जब आप ये तीनों मॉड्यूल्स अलग-अलग लिख लें, तो इन्हें एक `main.py` फाइल में कंबाइन करें और बिना AI के मैन्युअली यह टेस्ट स्क्रिप्ट रन करें:
+
+1. **Test Script Logic:**
+* स्क्रिप्ट चालू करें (वह खुद को एडमिन मोड में ले जाएगी)।
+* स्क्रिप्ट से कहें कि वह स्क्रीन को स्कैन करे और `ui_tree.json` फाइल जनरेट करे।
+* उस JSON फाइल को खोलकर चेक करें कि आपके कंप्यूटर पर खुले ऐप्स (जैसे क्रोम या नोटपैड) के बटन्स और कोऑर्डिनेट्स सही आ रहे हैं या नहीं।
+* JSON से नोटपैड के क्लोज बटन या टेक्स्ट एरिया का $(X, Y)$ उठाकर अपने `execute_click` फंक्शन में हार्डकोड करके देखें कि माउस खुद-ब-खुद सही जगह क्लिक कर रहा है या नहीं।
+
+
+
+जब आपका यह **Local JSON Generator + Input Control** बिना किसी लैग के 100% सटीक काम करने लगेगा, तब हमारा **Phase 1 पूरी तरह कम्प्लीट** हो जाएगा। इसके बाद हम सीधे Phase 2 में इसे क्लाउड AI के दिमाग से कनेक्ट कर देंगे।
+
+क्या आप इस आर्किटेक्चर के लिए सबसे पहले स्क्रीन स्क्रैपर (Module 2) की कोडिंग से शुरुआत करना चाहेंगे?

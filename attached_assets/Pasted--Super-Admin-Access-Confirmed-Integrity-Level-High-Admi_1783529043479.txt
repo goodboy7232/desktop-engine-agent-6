@@ -1,0 +1,172 @@
+[✓] Super Admin Access Confirmed!
+    Integrity Level: High (Administrator)
+[✓] Fail-safe ENABLED — Mouse top-left corner = Emergency Stop
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+[OCR] Using Windows native OCR (winocr) — no model load, instant
+[OCR] Backend 'winocr' ready in 0.00s (cached for future calls with same settings)
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 59 elements  (640ms)
+[→] Hotkey: win
+[→] Type: 'google chrome'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 26 elements  (786ms)
+[→] Hotkey: win
+[→] Type: 'google chrome'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 32 elements  (871ms)
+
+[→] Scanning TASKBAR  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x80 → 3840x160  (scale=2.00)
+    OCR: 14 elements  (97ms)
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 53 elements  (459ms)
+[→] Hotkey: win
+[→] Type: 'google chrome'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 33 elements  (769ms)
+[→] Hotkey: win
+[→] Type: 'google chrome'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 34 elements  (701ms)
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 45 elements  (473ms)
+[→] Hotkey: win
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 80 elements  (501ms)
+[→] Type: 'Notepad'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 46 elements  (495ms)
+[→] Hotkey: win+r
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 51 elements  (517ms)
+[→] Type: 'notepad'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 45 elements  (446ms)
+[→] Hotkey: win
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 77 elements  (549ms)
+[→] Type: 'notepad'
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 63 elements  (666ms)
+[→] Hotkey: win
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 85 elements  (605ms)
+[→] Type: 'Google Chrome'
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 73 elements  (815ms)
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 82 elements  (607ms)
+[→] Click(242, 117) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 67 elements  (583ms)
+[→] Click(340, 249) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 66 elements  (545ms)
+[→] Click(339, 250) [left]
+[→] Type: 'song name'
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "C:\Users\hacke\AppData\Local\Python\pythoncore-3.14-64\Lib\tkinter\__init__.py", line 2093, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\hacke\Downloads\Web-Agent (3)\Web-Agent\windows-agent\src\gui\app.py", line 1185, in do_save
+    self._ai_header_label.config(text=self._ai_provider_label())
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hacke\AppData\Local\Python\pythoncore-3.14-64\Lib\tkinter\__init__.py", line 2571, in __getattr__
+    return getattr(self.tk, attr)
+AttributeError: '_tkinter.tkapp' object has no attribute '_ai_header_label'
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "C:\Users\hacke\AppData\Local\Python\pythoncore-3.14-64\Lib\tkinter\__init__.py", line 2093, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\hacke\Downloads\Web-Agent (3)\Web-Agent\windows-agent\src\gui\app.py", line 1185, in do_save
+    self._ai_header_label.config(text=self._ai_provider_label())
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hacke\AppData\Local\Python\pythoncore-3.14-64\Lib\tkinter\__init__.py", line 2571, in __getattr__
+    return getattr(self.tk, attr)
+AttributeError: '_tkinter.tkapp' object has no attribute '_ai_header_label'
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 131 elements  (648ms)
+[→] KeyPress: win
+[→] Type: 'chrome'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 31 elements  (674ms)
+[→] KeyPress: win
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 78 elements  (518ms)
+[→] Click(521, 356) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 39 elements  (728ms)
+[→] KeyPress: win
+[→] Type: 'chrome'
+[→] KeyPress: enter
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 37 elements  (883ms)
+[→] Click(650, 530) [left]
+
+[→] Scanning FULL SCREEN  [mode: deep+OCR]
+    OCR upscale (winocr): 1920x1080 → 3840x2160  (scale=2.00)
+    OCR: 51 elements  (826ms)
+[→] Click(348, 91) [left]
+[→] Type: 'youtube.com'
+[→] KeyPress: enter
+
+[→] Scanning active window: 'Windows Control Agent — Phase 1'  [mode: deep+OCR]
+    UIA: 81 elements | screenshot ready  (845ms)
+    Color detection: done  (1ms)
+    OCR upscale (winocr): 1298x964 → 2596x1928  (scale=2.00)
+    OCR: 17 new elements  (302ms)
+[✓] Done: 55 total elements  (1148ms)

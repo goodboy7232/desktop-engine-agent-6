@@ -1,0 +1,29 @@
+16:50:11] [System] Windows Control Agent started — Phase 1 Local Engine
+[16:50:11] [System] Click 'Scan Active Window' to capture UI elements
+[16:50:11] [Tip] Admin mode mein chalao for full Task Manager access
+[16:50:11] [Admin] ✓ Elevated | PID: 14240
+[16:50:17] [Settings] Testing OpenRouter connection...
+[16:50:17] [OpenRouter] Client initialized — model=google/gemini-2.5-flash, key=sk-o...1371, base_url=https://openrouter.ai/api/v1, headers=HTTP-Referer/X-OpenRouter-Title
+[16:50:17] [OpenRouter] Verifying API key: sk-o...1371
+[16:50:18] [OpenRouter] Key verification OK — /models returned 343 models
+[16:50:28] [Settings] Gemini API key saved locally
+[16:50:28] [Settings] OpenRouter API key saved locally
+[16:50:28] [Settings] AI provider set: openrouter
+[16:50:37] [AI] Provider: OpenRouter · google/gemini-2.5-flash
+[16:50:37] [AI] Starting task: open youtube
+[16:50:37] [OpenRouter] Client initialized — model=google/gemini-2.5-flash, key=sk-o...1371, base_url=https://openrouter.ai/api/v1, headers=HTTP-Referer/X-OpenRouter-Title
+[16:50:37] [AI] ═══ Task shuru: 'open youtube'  (max 15 steps) ═══
+[16:50:37] [AI] Default scan: full_screen | deep=True | provider=OpenRouter
+[16:50:37] [AI] ─── Step 1/15 ───
+[16:50:37] [AI]   Scan [FULL SCREEN] → 101 elements (UIA:2 OCR:99) in 189ms
+[16:50:37] [OpenRouter] Request → model=google/gemini-2.5-flash, prompt_chars=15081, history_len=0
+[16:50:38] [OpenRouter] Chat completion failed (attempt 1, json_mode=True): APIStatusError: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None, 'previous_errors': [{'code': 402, 'message': 'This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account'}, {'code': 402, 'message': 'This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account'}, {'code': 402, 'message': 'This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account'}]}}, 'user_id': 'user_3GDNSFHVnQq7AUdLlrl1hgzGQsi'}
+  · Response body: {"error":{"message":"This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account","code":402,"metadata":{"provider_name":null,"previous_errors":[{"code":402,"message":"This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account"},{"code":402,"message":"This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account"},{"code":402,"message":"This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account"}]}},"user_id":"user_3GDNSFHVnQq7AUdLlrl1hgzGQsi"}
+  · HTTP status: 402
+  · Diagnosis: 402 means account/API key ke paas credits nahi hain. OpenRouter dashboard mein credits add karo.
+  · Traceback (last 5 lines):
+  ·     return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  ·                            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  ·   File "C:\Users\hacke\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\openai\_base_client.py", line 1105, in request
+  ·     raise self._make_status_error_from_response(err.response) from None
+  · openai.APIStatusError: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None, 'previous_errors': [{'code': 402, 'message': 'This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account'}, {'code': 402, 'message': 'This request requires more credits, or fewer max_tokens. You requested up to 65535 tokens, but can only afford 15998. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account'}, {'cod...

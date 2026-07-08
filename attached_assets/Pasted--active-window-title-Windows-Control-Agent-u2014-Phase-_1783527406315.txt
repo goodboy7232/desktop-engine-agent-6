@@ -1,0 +1,4418 @@
+{
+  "active_window_title": "Windows Control Agent \u2014 Phase 1",
+  "screen_resolution": [
+    1920,
+    1080
+  ],
+  "window_rect": [
+    -9,
+    -9,
+    1929,
+    1029
+  ],
+  "captured_at": "2026-07-08T21:39:55.252162",
+  "mode": "deep+OCR",
+  "capture_time_ms": 1280.9,
+  "element_count": 173,
+  "uia_count": 174,
+  "ocr_count": 72,
+  "elements": [
+    {
+      "element_id": 0,
+      "source": "UIA",
+      "type": "Window",
+      "name": "Windows Control Agent \u2014 Phase 1",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 0,
+      "bbox": {
+        "x": -9,
+        "y": -9,
+        "width": 1938,
+        "height": 1038
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 1,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 1,
+      "bbox": {
+        "x": 0,
+        "y": 29,
+        "width": 1920,
+        "height": 991
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 2,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 2,
+      "bbox": {
+        "x": 0,
+        "y": 992,
+        "width": 1920,
+        "height": 28
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 3,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1540,
+        "y": 994,
+        "width": 68,
+        "height": 24
+      },
+      "color": {
+        "hex": "#3FB950",
+        "name": "GitHub Green (Success)",
+        "rgb": [
+          63,
+          185,
+          80
+        ]
+      }
+    },
+    {
+      "element_id": 4,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1638,
+        "y": 994,
+        "width": 158,
+        "height": 24
+      },
+      "color": {
+        "hex": "#151B35",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          21,
+          27,
+          53
+        ]
+      }
+    },
+    {
+      "element_id": 5,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1816,
+        "y": 994,
+        "width": 94,
+        "height": 24
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 6,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 0,
+        "y": 994,
+        "width": 328,
+        "height": 24
+      },
+      "color": {
+        "hex": "#153265",
+        "name": "Dark Gray",
+        "rgb": [
+          21,
+          50,
+          101
+        ]
+      }
+    },
+    {
+      "element_id": 7,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 2,
+      "bbox": {
+        "x": 0,
+        "y": 139,
+        "width": 1920,
+        "height": 853
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 8,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1400,
+        "y": 139,
+        "width": 520,
+        "height": 853
+      },
+      "color": {
+        "hex": "#BC8CDE",
+        "name": "Light Purple",
+        "rgb": [
+          188,
+          140,
+          222
+        ]
+      }
+    },
+    {
+      "element_id": 9,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 1400,
+        "y": 928,
+        "width": 520,
+        "height": 64
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 10,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1400,
+        "y": 928,
+        "width": 499,
+        "height": 64
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 11,
+      "source": "UIA",
+      "type": "ScrollBar",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1899,
+        "y": 928,
+        "width": 21,
+        "height": 64
+      },
+      "color": {
+        "hex": "#858585",
+        "name": "Gray",
+        "rgb": [
+          133,
+          133,
+          133
+        ]
+      }
+    },
+    {
+      "element_id": 12,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Line up",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 928,
+        "width": 21,
+        "height": 21
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 13,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Page up",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 949,
+        "width": 21,
+        "height": 1
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 14,
+      "source": "UIA",
+      "type": "Thumb",
+      "name": "Position",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 950,
+        "width": 21,
+        "height": 21
+      },
+      "color": {
+        "hex": "#858585",
+        "name": "Gray",
+        "rgb": [
+          133,
+          133,
+          133
+        ]
+      }
+    },
+    {
+      "element_id": 15,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Line down",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 971,
+        "width": 21,
+        "height": 21
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 16,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 1400,
+        "y": 896,
+        "width": 520,
+        "height": 32
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 17,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1844,
+        "y": 899,
+        "width": 68,
+        "height": 26
+      },
+      "color": {
+        "hex": "#E6EDF3",
+        "name": "White",
+        "rgb": [
+          230,
+          237,
+          243
+        ]
+      }
+    },
+    {
+      "element_id": 18,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1400,
+        "y": 898,
+        "width": 91,
+        "height": 27
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 19,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 1400,
+        "y": 544,
+        "width": 520,
+        "height": 351
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 20,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1400,
+        "y": 847,
+        "width": 520,
+        "height": 48
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 21,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1841,
+        "y": 855,
+        "width": 71,
+        "height": 32
+      },
+      "color": {
+        "hex": "#DA3633",
+        "name": "Crimson (Error/Close)",
+        "rgb": [
+          218,
+          54,
+          51
+        ]
+      }
+    },
+    {
+      "element_id": 22,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1769,
+        "y": 855,
+        "width": 68,
+        "height": 32
+      },
+      "color": {
+        "hex": "#E6EDF3",
+        "name": "White",
+        "rgb": [
+          230,
+          237,
+          243
+        ]
+      }
+    },
+    {
+      "element_id": 23,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1723,
+        "y": 860,
+        "width": 40,
+        "height": 22
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 24,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1673,
+        "y": 860,
+        "width": 48,
+        "height": 21
+      },
+      "color": {
+        "hex": "#212656",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          86
+        ]
+      }
+    },
+    {
+      "element_id": 25,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1408,
+        "y": 856,
+        "width": 253,
+        "height": 30
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 26,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1400,
+        "y": 580,
+        "width": 520,
+        "height": 267
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 27,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1400,
+        "y": 580,
+        "width": 499,
+        "height": 267
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 28,
+      "source": "UIA",
+      "type": "ScrollBar",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 580,
+        "width": 21,
+        "height": 267
+      },
+      "color": {
+        "hex": "#858585",
+        "name": "Gray",
+        "rgb": [
+          133,
+          133,
+          133
+        ]
+      }
+    },
+    {
+      "element_id": 29,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1400,
+        "y": 544,
+        "width": 520,
+        "height": 36
+      },
+      "color": {
+        "hex": "#BC8CDE",
+        "name": "Light Purple",
+        "rgb": [
+          188,
+          140,
+          222
+        ]
+      }
+    },
+    {
+      "element_id": 30,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1817,
+        "y": 548,
+        "width": 95,
+        "height": 28
+      },
+      "color": {
+        "hex": "#30363D",
+        "name": "Dark Gray",
+        "rgb": [
+          48,
+          54,
+          61
+        ]
+      }
+    },
+    {
+      "element_id": 31,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1400,
+        "y": 545,
+        "width": 404,
+        "height": 34
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 32,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 1400,
+        "y": 396,
+        "width": 520,
+        "height": 148
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 33,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1400,
+        "y": 396,
+        "width": 499,
+        "height": 148
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 34,
+      "source": "UIA",
+      "type": "ScrollBar",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1899,
+        "y": 396,
+        "width": 21,
+        "height": 148
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 35,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Line up",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 396,
+        "width": 21,
+        "height": 21
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 36,
+      "source": "UIA",
+      "type": "Thumb",
+      "name": "Position",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 417,
+        "width": 21,
+        "height": 31
+      },
+      "color": {
+        "hex": "#858585",
+        "name": "Gray",
+        "rgb": [
+          133,
+          133,
+          133
+        ]
+      }
+    },
+    {
+      "element_id": 37,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Page down",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 448,
+        "width": 21,
+        "height": 75
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 38,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Line down",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 523,
+        "width": 21,
+        "height": 21
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 39,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 1400,
+        "y": 360,
+        "width": 520,
+        "height": 36
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 40,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1739,
+        "y": 364,
+        "width": 61,
+        "height": 28
+      },
+      "color": {
+        "hex": "#30363D",
+        "name": "Dark Gray",
+        "rgb": [
+          48,
+          54,
+          61
+        ]
+      }
+    },
+    {
+      "element_id": 41,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1812,
+        "y": 364,
+        "width": 100,
+        "height": 28
+      },
+      "color": {
+        "hex": "#E6EDF3",
+        "name": "White",
+        "rgb": [
+          230,
+          237,
+          243
+        ]
+      }
+    },
+    {
+      "element_id": 42,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1400,
+        "y": 361,
+        "width": 124,
+        "height": 34
+      },
+      "color": {
+        "hex": "#154879",
+        "name": "Dark Gray",
+        "rgb": [
+          21,
+          72,
+          121
+        ]
+      }
+    },
+    {
+      "element_id": 43,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 1400,
+        "y": 175,
+        "width": 520,
+        "height": 184
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 44,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1400,
+        "y": 175,
+        "width": 499,
+        "height": 184
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 45,
+      "source": "UIA",
+      "type": "ScrollBar",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1899,
+        "y": 175,
+        "width": 21,
+        "height": 184
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 46,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Line up",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 175,
+        "width": 21,
+        "height": 21
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 47,
+      "source": "UIA",
+      "type": "Thumb",
+      "name": "Position",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 196,
+        "width": 21,
+        "height": 21
+      },
+      "color": {
+        "hex": "#858585",
+        "name": "Gray",
+        "rgb": [
+          133,
+          133,
+          133
+        ]
+      }
+    },
+    {
+      "element_id": 48,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Page down",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 217,
+        "width": 21,
+        "height": 121
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 49,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Line down",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 1899,
+        "y": 338,
+        "width": 21,
+        "height": 21
+      },
+      "color": {
+        "hex": "#F0F0F0",
+        "name": "White",
+        "rgb": [
+          240,
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "element_id": 50,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 1400,
+        "y": 139,
+        "width": 520,
+        "height": 36
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 51,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1851,
+        "y": 143,
+        "width": 61,
+        "height": 28
+      },
+      "color": {
+        "hex": "#303680",
+        "name": "Dark Gray",
+        "rgb": [
+          48,
+          54,
+          128
+        ]
+      }
+    },
+    {
+      "element_id": 52,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1400,
+        "y": 140,
+        "width": 116,
+        "height": 34
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 53,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1399,
+        "y": 139,
+        "width": 1,
+        "height": 853
+      },
+      "color": {
+        "hex": "#30363D",
+        "name": "Dark Gray",
+        "rgb": [
+          48,
+          54,
+          61
+        ]
+      }
+    },
+    {
+      "element_id": 54,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 0,
+        "y": 139,
+        "width": 1399,
+        "height": 853
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 55,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 1384,
+        "y": 173,
+        "width": 15,
+        "height": 819
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 56,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 0,
+        "y": 173,
+        "width": 1384,
+        "height": 819
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 57,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 0,
+        "y": 173,
+        "width": 467,
+        "height": 6942
+      },
+      "color": {
+        "hex": "#212123",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          33,
+          33,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 131,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 1040,
+        "width": 451,
+        "height": 96
+      },
+      "color": {
+        "hex": "#212123",
+        "name": "Very Dark (Background)",
+        "rgb": [
+          33,
+          33,
+          35
+        ]
+      }
+    },
+    {
+      "element_id": 132,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 968,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 133,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 896,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 134,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 824,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 135,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 752,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 136,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 680,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 137,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 608,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 138,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 536,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 139,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 464,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 140,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 392,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 141,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 320,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 142,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 248,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 143,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 6,
+      "bbox": {
+        "x": 8,
+        "y": 176,
+        "width": 451,
+        "height": 66
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 144,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 4,
+      "bbox": {
+        "x": 0,
+        "y": 139,
+        "width": 1399,
+        "height": 34
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 145,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 1181,
+        "y": 144,
+        "width": 206,
+        "height": 24
+      },
+      "color": {
+        "hex": "#587C75",
+        "name": "Gray",
+        "rgb": [
+          88,
+          124,
+          117
+        ]
+      }
+    },
+    {
+      "element_id": 146,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 5,
+      "bbox": {
+        "x": 0,
+        "y": 139,
+        "width": 116,
+        "height": 34
+      },
+      "color": {
+        "hex": "#151B3A",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          21,
+          27,
+          58
+        ]
+      }
+    },
+    {
+      "element_id": 147,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 2,
+      "bbox": {
+        "x": 12,
+        "y": 81,
+        "width": 1896,
+        "height": 58
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 148,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1607,
+        "y": 98,
+        "width": 133,
+        "height": 24
+      },
+      "color": {
+        "hex": "#7CBBD5",
+        "name": "Sky Blue",
+        "rgb": [
+          124,
+          187,
+          213
+        ]
+      }
+    },
+    {
+      "element_id": 149,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1451,
+        "y": 99,
+        "width": 148,
+        "height": 22
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 150,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1385,
+        "y": 98,
+        "width": 62,
+        "height": 24
+      },
+      "color": {
+        "hex": "#261117",
+        "name": "VS Code Dark BG",
+        "rgb": [
+          38,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 151,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1249,
+        "y": 96,
+        "width": 116,
+        "height": 28
+      },
+      "color": {
+        "hex": "#D29922",
+        "name": "Warning Yellow",
+        "rgb": [
+          210,
+          153,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 152,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1234,
+        "y": 89,
+        "width": 1,
+        "height": 42
+      },
+      "color": {
+        "hex": "#30363D",
+        "name": "Dark Gray",
+        "rgb": [
+          48,
+          54,
+          61
+        ]
+      }
+    },
+    {
+      "element_id": 153,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1099,
+        "y": 99,
+        "width": 125,
+        "height": 21
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 154,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1013,
+        "y": 91,
+        "width": 82,
+        "height": 38
+      },
+      "color": {
+        "hex": "#BC8CFF",
+        "name": "Light Purple",
+        "rgb": [
+          188,
+          140,
+          255
+        ]
+      }
+    },
+    {
+      "element_id": 155,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 963,
+        "y": 98,
+        "width": 46,
+        "height": 24
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 156,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 952,
+        "y": 89,
+        "width": 1,
+        "height": 42
+      },
+      "color": {
+        "hex": "#30363D",
+        "name": "Dark Gray",
+        "rgb": [
+          48,
+          54,
+          61
+        ]
+      }
+    },
+    {
+      "element_id": 157,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1772,
+        "y": 89,
+        "width": 136,
+        "height": 42
+      },
+      "color": {
+        "hex": "#73B5F3",
+        "name": "Sky Blue",
+        "rgb": [
+          115,
+          181,
+          243
+        ]
+      }
+    },
+    {
+      "element_id": 158,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 828,
+        "y": 89,
+        "width": 106,
+        "height": 42
+      },
+      "color": {
+        "hex": "#30363D",
+        "name": "Dark Gray",
+        "rgb": [
+          48,
+          54,
+          61
+        ]
+      }
+    },
+    {
+      "element_id": 159,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 666,
+        "y": 89,
+        "width": 154,
+        "height": 42
+      },
+      "color": {
+        "hex": "#1F6FED",
+        "name": "Accent Blue (Button)",
+        "rgb": [
+          31,
+          111,
+          237
+        ]
+      }
+    },
+    {
+      "element_id": 160,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 528,
+        "y": 89,
+        "width": 130,
+        "height": 42
+      },
+      "color": {
+        "hex": "#3FB98A",
+        "name": "GitHub Green (Success)",
+        "rgb": [
+          63,
+          185,
+          138
+        ]
+      }
+    },
+    {
+      "element_id": 161,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 392,
+        "y": 89,
+        "width": 128,
+        "height": 42
+      },
+      "color": {
+        "hex": "#D29922",
+        "name": "Warning Yellow",
+        "rgb": [
+          210,
+          153,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 162,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 230,
+        "y": 89,
+        "width": 154,
+        "height": 42
+      },
+      "color": {
+        "hex": "#E6EDF5",
+        "name": "White",
+        "rgb": [
+          230,
+          237,
+          245
+        ]
+      }
+    },
+    {
+      "element_id": 163,
+      "source": "UIA",
+      "type": "Button",
+      "name": "",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 12,
+        "y": 89,
+        "width": 210,
+        "height": 42
+      },
+      "color": {
+        "hex": "#238636",
+        "name": "GitHub Green (Success)",
+        "rgb": [
+          35,
+          134,
+          54
+        ]
+      }
+    },
+    {
+      "element_id": 164,
+      "source": "UIA",
+      "type": "Pane",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 2,
+      "bbox": {
+        "x": 0,
+        "y": 29,
+        "width": 1920,
+        "height": 52
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 165,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 1780,
+        "y": 43,
+        "width": 124,
+        "height": 24
+      },
+      "color": {
+        "hex": "#0D112B",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          13,
+          17,
+          43
+        ]
+      }
+    },
+    {
+      "element_id": 166,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 335,
+        "y": 45,
+        "width": 163,
+        "height": 20
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 167,
+      "source": "UIA",
+      "type": "Image",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 16,
+        "y": 41,
+        "width": 303,
+        "height": 28
+      },
+      "color": {
+        "hex": "#E6EDF3",
+        "name": "White",
+        "rgb": [
+          230,
+          237,
+          243
+        ]
+      }
+    },
+    {
+      "element_id": 168,
+      "source": "UIA",
+      "type": "TitleBar",
+      "name": "",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 1,
+      "bbox": {
+        "x": 20,
+        "y": -6,
+        "width": 1900,
+        "height": 35
+      },
+      "color": {
+        "hex": "#F2F3F4",
+        "name": "White",
+        "rgb": [
+          242,
+          243,
+          244
+        ]
+      }
+    },
+    {
+      "element_id": 169,
+      "source": "UIA",
+      "type": "MenuBar",
+      "name": "System",
+      "clickable": false,
+      "enabled": true,
+      "visible": true,
+      "depth": 2,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 28,
+        "height": 28
+      },
+      "color": {
+        "hex": "#E6E7E9",
+        "name": "White",
+        "rgb": [
+          230,
+          231,
+          233
+        ]
+      }
+    },
+    {
+      "element_id": 170,
+      "source": "UIA",
+      "type": "MenuItem",
+      "name": "System",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 3,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 28,
+        "height": 28
+      },
+      "color": {
+        "hex": "#E6E7E9",
+        "name": "White",
+        "rgb": [
+          230,
+          231,
+          233
+        ]
+      }
+    },
+    {
+      "element_id": 171,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Minimize",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 2,
+      "bbox": {
+        "x": 1740,
+        "y": 0,
+        "width": 60,
+        "height": 28
+      },
+      "color": {
+        "hex": "#F2F3F5",
+        "name": "White",
+        "rgb": [
+          242,
+          243,
+          245
+        ]
+      }
+    },
+    {
+      "element_id": 172,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Restore",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 2,
+      "bbox": {
+        "x": 1800,
+        "y": 0,
+        "width": 59,
+        "height": 28
+      },
+      "color": {
+        "hex": "#F2F3F5",
+        "name": "White",
+        "rgb": [
+          242,
+          243,
+          245
+        ]
+      }
+    },
+    {
+      "element_id": 173,
+      "source": "UIA",
+      "type": "Button",
+      "name": "Close",
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 2,
+      "bbox": {
+        "x": 1859,
+        "y": 0,
+        "width": 61,
+        "height": 28
+      },
+      "color": {
+        "hex": "#9E9EA1",
+        "name": "Gray",
+        "rgb": [
+          158,
+          158,
+          161
+        ]
+      }
+    },
+    {
+      "element_id": 174,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Windows Control Agent",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 29,
+        "y": 8,
+        "width": 169,
+        "height": 16
+      },
+      "color": {
+        "hex": "#F2F3F5",
+        "name": "White",
+        "rgb": [
+          242,
+          243,
+          245
+        ]
+      }
+    },
+    {
+      "element_id": 175,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Phase 1",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 224,
+        "y": 8,
+        "width": 50,
+        "height": 12
+      },
+      "color": {
+        "hex": "#B9BABB",
+        "name": "Silver",
+        "rgb": [
+          185,
+          186,
+          187
+        ]
+      }
+    },
+    {
+      "element_id": 176,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "\"active window title\": \"Windows Control Agent",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1419,
+        "y": 199,
+        "width": 358,
+        "height": 13
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 177,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Pane",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 104,
+        "y": 262,
+        "width": 26,
+        "height": 8
+      },
+      "color": {
+        "hex": "#8B8060",
+        "name": "Gray",
+        "rgb": [
+          139,
+          128,
+          96
+        ]
+      }
+    },
+    {
+      "element_id": 178,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Pane",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 104,
+        "y": 334,
+        "width": 26,
+        "height": 8
+      },
+      "color": {
+        "hex": "#8B8060",
+        "name": "Gray",
+        "rgb": [
+          139,
+          128,
+          96
+        ]
+      }
+    },
+    {
+      "element_id": 179,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Image",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 104,
+        "y": 406,
+        "width": 33,
+        "height": 11
+      },
+      "color": {
+        "hex": "#8B949E",
+        "name": "Gray",
+        "rgb": [
+          139,
+          148,
+          158
+        ]
+      }
+    },
+    {
+      "element_id": 180,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "994",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 94,
+        "y": 434,
+        "width": 20,
+        "height": 8
+      },
+      "color": {
+        "hex": "#423B44",
+        "name": "Dark Gray",
+        "rgb": [
+          66,
+          59,
+          68
+        ]
+      }
+    },
+    {
+      "element_id": 181,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Image",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 104,
+        "y": 478,
+        "width": 33,
+        "height": 11
+      },
+      "color": {
+        "hex": "#8B949E",
+        "name": "Gray",
+        "rgb": [
+          139,
+          148,
+          158
+        ]
+      }
+    },
+    {
+      "element_id": 182,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "994",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 94,
+        "y": 506,
+        "width": 20,
+        "height": 8
+      },
+      "color": {
+        "hex": "#423B44",
+        "name": "Dark Gray",
+        "rgb": [
+          66,
+          59,
+          68
+        ]
+      }
+    },
+    {
+      "element_id": 183,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Image",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 104,
+        "y": 550,
+        "width": 33,
+        "height": 11
+      },
+      "color": {
+        "hex": "#8B949E",
+        "name": "Gray",
+        "rgb": [
+          139,
+          148,
+          158
+        ]
+      }
+    },
+    {
+      "element_id": 184,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "994",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 94,
+        "y": 578,
+        "width": 20,
+        "height": 8
+      },
+      "color": {
+        "hex": "#423B44",
+        "name": "Dark Gray",
+        "rgb": [
+          66,
+          59,
+          68
+        ]
+      }
+    },
+    {
+      "element_id": 185,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Image",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 104,
+        "y": 622,
+        "width": 33,
+        "height": 11
+      },
+      "color": {
+        "hex": "#8B949E",
+        "name": "Gray",
+        "rgb": [
+          139,
+          148,
+          158
+        ]
+      }
+    },
+    {
+      "element_id": 186,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Pane",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 104,
+        "y": 694,
+        "width": 26,
+        "height": 8
+      },
+      "color": {
+        "hex": "#8B8060",
+        "name": "Gray",
+        "rgb": [
+          139,
+          128,
+          96
+        ]
+      }
+    },
+    {
+      "element_id": 187,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Pane",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 104,
+        "y": 766,
+        "width": 26,
+        "height": 8
+      },
+      "color": {
+        "hex": "#8B8060",
+        "name": "Gray",
+        "rgb": [
+          139,
+          128,
+          96
+        ]
+      }
+    },
+    {
+      "element_id": 188,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Pane",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 104,
+        "y": 838,
+        "width": 26,
+        "height": 8
+      },
+      "color": {
+        "hex": "#8B8060",
+        "name": "Gray",
+        "rgb": [
+          139,
+          128,
+          96
+        ]
+      }
+    },
+    {
+      "element_id": 189,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Pane",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 111,
+        "y": 910,
+        "width": 26,
+        "height": 8
+      },
+      "color": {
+        "hex": "#8B8060",
+        "name": "Gray",
+        "rgb": [
+          139,
+          128,
+          96
+        ]
+      }
+    },
+    {
+      "element_id": 190,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "499",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 142,
+        "y": 938,
+        "width": 20,
+        "height": 8
+      },
+      "color": {
+        "hex": "#484F58",
+        "name": "Dark Gray",
+        "rgb": [
+          72,
+          79,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 191,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Windows Control Agent \u2014",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 166,
+        "y": 189,
+        "width": 185,
+        "height": 13
+      },
+      "color": {
+        "hex": "#AA702D",
+        "name": "Sienna",
+        "rgb": [
+          170,
+          112,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 192,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "itHub Ca-k",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 268,
+        "y": 217,
+        "width": 68,
+        "height": 9
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 193,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "itHub Ca-k",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 268,
+        "y": 289,
+        "width": 68,
+        "height": 9
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 194,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "iitHub",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 243,
+        "y": 361,
+        "width": 37,
+        "height": 9
+      },
+      "color": {
+        "hex": "#484F58",
+        "name": "Dark Gray",
+        "rgb": [
+          72,
+          79,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 195,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "iitHub",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 251,
+        "y": 505,
+        "width": 36,
+        "height": 9
+      },
+      "color": {
+        "hex": "#484F58",
+        "name": "Dark Gray",
+        "rgb": [
+          72,
+          79,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 196,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "iitHub",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 243,
+        "y": 577,
+        "width": 37,
+        "height": 9
+      },
+      "color": {
+        "hex": "#484F58",
+        "name": "Dark Gray",
+        "rgb": [
+          72,
+          79,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 197,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Ca-k",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 289,
+        "y": 361,
+        "width": 26,
+        "height": 9
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 198,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Ca-k",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 296,
+        "y": 505,
+        "width": 26,
+        "height": 9
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 199,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Ca-k",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 289,
+        "y": 577,
+        "width": 26,
+        "height": 9
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 200,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Panel",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 324,
+        "y": 361,
+        "width": 33,
+        "height": 9
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 201,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Panel",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 324,
+        "y": 577,
+        "width": 33,
+        "height": 9
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 202,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "itHub Ca-k",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 268,
+        "y": 721,
+        "width": 68,
+        "height": 9
+      },
+      "color": {
+        "hex": "#21262D",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 203,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "_ ight Purple",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 276,
+        "y": 793,
+        "width": 81,
+        "height": 12
+      },
+      "color": {
+        "hex": "#21263C",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          33,
+          38,
+          60
+        ]
+      }
+    },
+    {
+      "element_id": 204,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Phase 1",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 359,
+        "y": 189,
+        "width": 55,
+        "height": 10
+      },
+      "color": {
+        "hex": "#484D2D",
+        "name": "Dark Gray",
+        "rgb": [
+          72,
+          77,
+          45
+        ]
+      }
+    },
+    {
+      "element_id": 205,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "#801117",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 365,
+        "y": 218,
+        "width": 48,
+        "height": 8
+      },
+      "color": {
+        "hex": "#354858",
+        "name": "Dark Gray",
+        "rgb": [
+          53,
+          72,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 206,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "#801117",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 365,
+        "y": 290,
+        "width": 48,
+        "height": 8
+      },
+      "color": {
+        "hex": "#354858",
+        "name": "Dark Gray",
+        "rgb": [
+          53,
+          72,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 207,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "#161822",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 365,
+        "y": 362,
+        "width": 48,
+        "height": 8
+      },
+      "color": {
+        "hex": "#354858",
+        "name": "Dark Gray",
+        "rgb": [
+          53,
+          72,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 208,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "#151835",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 365,
+        "y": 506,
+        "width": 48,
+        "height": 8
+      },
+      "color": {
+        "hex": "#354858",
+        "name": "Dark Gray",
+        "rgb": [
+          53,
+          72,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 209,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "#161822",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 365,
+        "y": 578,
+        "width": 48,
+        "height": 8
+      },
+      "color": {
+        "hex": "#354858",
+        "name": "Dark Gray",
+        "rgb": [
+          53,
+          72,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 210,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "#801117",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 365,
+        "y": 722,
+        "width": 48,
+        "height": 8
+      },
+      "color": {
+        "hex": "#354858",
+        "name": "Dark Gray",
+        "rgb": [
+          53,
+          72,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 211,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "*scacci",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 365,
+        "y": 794,
+        "width": 46,
+        "height": 8
+      },
+      "color": {
+        "hex": "#48423C",
+        "name": "Dark Gray",
+        "rgb": [
+          72,
+          66,
+          60
+        ]
+      }
+    },
+    {
+      "element_id": 212,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "\"screen resolution\":",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1419,
+        "y": 217,
+        "width": 156,
+        "height": 10
+      },
+      "color": {
+        "hex": "#2C3A22",
+        "name": "VS Code Panel",
+        "rgb": [
+          44,
+          58,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 213,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "1920,",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1435,
+        "y": 235,
+        "width": 37,
+        "height": 13
+      },
+      "color": {
+        "hex": "#258950",
+        "name": "GitHub Green (Success)",
+        "rgb": [
+          37,
+          137,
+          80
+        ]
+      }
+    },
+    {
+      "element_id": 214,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "1080",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1435,
+        "y": 253,
+        "width": 31,
+        "height": 10
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 215,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "\"window rect\" :",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1419,
+        "y": 289,
+        "width": 107,
+        "height": 10
+      },
+      "color": {
+        "hex": "#258950",
+        "name": "GitHub Green (Success)",
+        "rgb": [
+          37,
+          137,
+          80
+        ]
+      }
+    },
+    {
+      "element_id": 216,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "-9,",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1436,
+        "y": 307,
+        "width": 20,
+        "height": 13
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 217,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "\"actions\" :",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1419,
+        "y": 420,
+        "width": 75,
+        "height": 10
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 218,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "\"action\" :",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1451,
+        "y": 456,
+        "width": 68,
+        "height": 10
+      },
+      "color": {
+        "hex": "#156AB4",
+        "name": "Windows Blue",
+        "rgb": [
+          21,
+          106,
+          180
+        ]
+      }
+    },
+    {
+      "element_id": 219,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "scan\"",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1539,
+        "y": 456,
+        "width": 38,
+        "height": 10
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 220,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "mode\". \"fast\"",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1458,
+        "y": 474,
+        "width": 103,
+        "height": 10
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 221,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "ek morning image download karo",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1495,
+        "y": 594,
+        "width": 240,
+        "height": 13
+      },
+      "color": {
+        "hex": "#0D3FBA",
+        "name": "Windows Blue",
+        "rgb": [
+          13,
+          63,
+          186
+        ]
+      }
+    },
+    {
+      "element_id": 222,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Phase 1\",",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1803,
+        "y": 199,
+        "width": 69,
+        "height": 13
+      },
+      "color": {
+        "hex": "#3FB950",
+        "name": "GitHub Green (Success)",
+        "rgb": [
+          63,
+          185,
+          80
+        ]
+      }
+    },
+    {
+      "element_id": 223,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Plan: Open Google Chrome browser Navigate to Google Images website",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1417,
+        "y": 611,
+        "width": 474,
+        "height": 12
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 224,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Search for morning images Select and download a morning image",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1416,
+        "y": 626,
+        "width": 440,
+        "height": 12
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 225,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Provider: Open Router",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1417,
+        "y": 641,
+        "width": 139,
+        "height": 12
+      },
+      "color": {
+        "hex": "#26598A",
+        "name": "Dark Gray",
+        "rgb": [
+          38,
+          89,
+          138
+        ]
+      }
+    },
+    {
+      "element_id": 226,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Crash: ChatSession. got an unexpected keyword argument",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1437,
+        "y": 656,
+        "width": 448,
+        "height": 12
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 227,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "X Task error \u2014 1 steps, 3.8s",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1405,
+        "y": 684,
+        "width": 234,
+        "height": 16
+      },
+      "color": {
+        "hex": "#39D353",
+        "name": "GitHub Green (Success)",
+        "rgb": [
+          57,
+          211,
+          83
+        ]
+      }
+    },
+    {
+      "element_id": 228,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "[21:32:32) ek morning image download karo",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1404,
+        "y": 720,
+        "width": 331,
+        "height": 13
+      },
+      "color": {
+        "hex": "#BC8CFF",
+        "name": "Light Purple",
+        "rgb": [
+          188,
+          140,
+          255
+        ]
+      }
+    },
+    {
+      "element_id": 229,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Plan: Open Google Chrome browser Navigate to Google Images website",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1417,
+        "y": 737,
+        "width": 474,
+        "height": 12
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 230,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Search for morning images Select and download an image",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1416,
+        "y": 752,
+        "width": 391,
+        "height": 12
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 231,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Provider: Open Router",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1417,
+        "y": 767,
+        "width": 139,
+        "height": 12
+      },
+      "color": {
+        "hex": "#26598A",
+        "name": "Dark Gray",
+        "rgb": [
+          38,
+          89,
+          138
+        ]
+      }
+    },
+    {
+      "element_id": 232,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Crash: ChatSession. got an unexpected keyword argument",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1437,
+        "y": 782,
+        "width": 448,
+        "height": 12
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 233,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "14cc",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 38,
+        "y": 794,
+        "width": 26,
+        "height": 8
+      },
+      "color": {
+        "hex": "#283B51",
+        "name": "Dark Gray",
+        "rgb": [
+          40,
+          59,
+          81
+        ]
+      }
+    },
+    {
+      "element_id": 234,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "14cc",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 38,
+        "y": 866,
+        "width": 26,
+        "height": 8
+      },
+      "color": {
+        "hex": "#283B51",
+        "name": "Dark Gray",
+        "rgb": [
+          40,
+          59,
+          81
+        ]
+      }
+    },
+    {
+      "element_id": 235,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "14cc",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 38,
+        "y": 938,
+        "width": 26,
+        "height": 8
+      },
+      "color": {
+        "hex": "#283B51",
+        "name": "Dark Gray",
+        "rgb": [
+          40,
+          59,
+          81
+        ]
+      }
+    },
+    {
+      "element_id": 236,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "t' Free Al",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 320,
+        "y": 826,
+        "width": 87,
+        "height": 19
+      },
+      "color": {
+        "hex": "#86888C",
+        "name": "Gray",
+        "rgb": [
+          134,
+          136,
+          140
+        ]
+      }
+    },
+    {
+      "element_id": 237,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "Model APIs \u2014...",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 415,
+        "y": 830,
+        "width": 132,
+        "height": 14
+      },
+      "color": {
+        "hex": "#CECED0",
+        "name": "Silver",
+        "rgb": [
+          206,
+          206,
+          208
+        ]
+      }
+    },
+    {
+      "element_id": 238,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "iitHub",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 243,
+        "y": 865,
+        "width": 37,
+        "height": 9
+      },
+      "color": {
+        "hex": "#484F58",
+        "name": "Dark Gray",
+        "rgb": [
+          72,
+          79,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 239,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "iitHub",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 243,
+        "y": 937,
+        "width": 37,
+        "height": 9
+      },
+      "color": {
+        "hex": "#484F58",
+        "name": "Dark Gray",
+        "rgb": [
+          72,
+          79,
+          88
+        ]
+      }
+    },
+    {
+      "element_id": 240,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "X Task error \u2014",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1405,
+        "y": 810,
+        "width": 123,
+        "height": 15
+      },
+      "color": {
+        "hex": "#0D1117",
+        "name": "GitHub Dark BG",
+        "rgb": [
+          13,
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "element_id": 241,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "fast hcga",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1403,
+        "y": 948,
+        "width": 61,
+        "height": 12
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 242,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "C [scan]",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1404,
+        "y": 963,
+        "width": 115,
+        "height": 12
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 243,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "1 steps, 4.8s",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1537,
+        "y": 813,
+        "width": 102,
+        "height": 13
+      },
+      "color": {
+        "hex": "#39D353",
+        "name": "GitHub Green (Success)",
+        "rgb": [
+          57,
+          211,
+          83
+        ]
+      }
+    },
+    {
+      "element_id": 244,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "OCR tradel pehli baat- 3-55 rein load hcga, baad rein",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1528,
+        "y": 933,
+        "width": 356,
+        "height": 12
+      },
+      "color": {
+        "hex": "#161B22",
+        "name": "GitHub Dark Panel",
+        "rgb": [
+          22,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "element_id": 245,
+      "source": "OCR",
+      "type": "OCR_Text",
+      "name": "5 seconds rein active Windc'.\u2022.' scan shut-u hcga!",
+      "confidence": 0.9,
+      "clickable": true,
+      "enabled": true,
+      "visible": true,
+      "depth": 99,
+      "bbox": {
+        "x": 1529,
+        "y": 963,
+        "width": 311,
+        "height": 12
+      },
+      "color": {
+        "hex": "#1F3647",
+        "name": "GitHub Dark Card",
+        "rgb": [
+          31,
+          54,
+          71
+        ]
+      }
+    }
+  ]
+}
